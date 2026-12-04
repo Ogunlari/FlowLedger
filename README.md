@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # FlowLedger
 
 A full-stack personal and small-business finance manager. Track transactions,
@@ -58,3 +59,6 @@ npm run dev
 =======
 # FlowLadger
 >>>>>>> 621d6435aea3f6e04ab5e2178c1233d18a18260c
+=======
+# FlowLedger
+>>>>>>> 925254010996f1c4a7c53f87fa05cee5298628bf
