@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FlowLedger
 
 A full-stack personal and small-business finance manager. Track transactions,
@@ -54,3 +55,6 @@ npm run dev
 
 - Email: `demo@flowledger.dev`
 - Password: `Password123!`
+=======
+# FlowLadger
+>>>>>>> 621d6435aea3f6e04ab5e2178c1233d18a18260c
